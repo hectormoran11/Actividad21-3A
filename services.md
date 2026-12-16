@@ -1,12 +1,12 @@
 ---
-title: Services
+title: Carta
 layout: services
-description: Services
+description: Carta del Café del Muelle
 intro_image: "images/illustrations/reading.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
 ---
 
-# Services that grow with your business
+# Nuestra carta
 
-Aliquam erat volutpat. Morbi nisl tortor, dignissim eget efficitur vel, auctor non felis. Fusce quis viverra mi. Aenean quis massa pretium, ullamcorper nisi eget, hendrerit odio.
+Productos de proximidad, café recién molido y todo elaborado cada día.

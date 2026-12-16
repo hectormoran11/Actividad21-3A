@@ -1,6 +1,7 @@
-baseurl: '/'
+url: 'https://actividad21-3a.netlify.app'
+baseurl: ''
 permalink: pretty
-title: 'Jekyll Serif'
+title: 'Café del Muelle'
 
 logo:
   mobile: "images/logo/logo-mobile.svg"

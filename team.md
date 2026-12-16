@@ -1,12 +1,12 @@
 ---
-title: Team
+title: Equipo
 layout: teams
-description: Team
+description: El equipo del Café del Muelle
 permalink: "/team/"
 intro_image_absolute: true
 intro_image_hide_on_mobile: false
 ---
 
-# Meet The Team
+# Conoce al equipo
 
-Our team of qualified accountants and financial consultants can help your business at any stage of it's growth.
+Las personas que hacen que cada mañana huela a café recién hecho.

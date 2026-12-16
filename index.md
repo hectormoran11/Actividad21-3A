@@ -1,13 +1,13 @@
 ---
-title: Jekyll Serif Theme
+title: Café del Muelle
 layout: home
-description: Jekyll Serif contains content types for a typical business website. The theme is fully responsive, blazing fast and artfully illustrated.
+description: Cafetería de especialidad en Santander. Café recién molido, desayunos y bollería artesana junto a la bahía.
 intro_image: "images/illustrations/pointing.svg"
 intro_image_absolute: true
 intro_image_hide_on_mobile: true
 show_call_box: true
 ---
 
-# Serif - A Jekyll Business Theme.
+# Café del Muelle: tu parada junto a la bahía.
 
-Serif contains content types for a typical business website. The theme is fully responsive, blazing fast and artfully illustrated.
+Café de especialidad, desayunos y **bollería artesana** hecha cada madrugada. Un lugar tranquilo en el corazón de Santander para empezar bien el día.
