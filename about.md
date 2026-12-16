@@ -9,7 +9,7 @@ El **Café del Muelle** nació con una idea sencilla: ofrecer un café excelente
 
 ## Nuestra historia
 
-Abrimos en 2020 en un antiguo almacén del puerto. Desde entonces trabajamos con *tostadores locales* y proveedores de Cantabria para que cada taza tenga origen y calidad.
+Abrimos en 2021 en un antiguo almacén del puerto. Desde entonces trabajamos con *tostadores locales* y proveedores de Cantabria para que cada taza tenga origen y calidad.
 
 ## Nuestros valores
 
